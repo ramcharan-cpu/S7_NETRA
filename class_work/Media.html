@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Media Example</title>
+    <style>
+        img,video{
+            width: 400px;
+            max-width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <h2>1.Normal Image</h2>
+    <img src="https://www.w3schools.com/html/img_chania.jpg"
+    alt="City View"
+    width="400"
+    height="300"
+    loading="lazy">
+    <h2>2.Responsive image using picture</h2>
+    <picture>
+        <source media="(max-width:1000px)"
+        srcset="https://www.w3schools.com/html/img_girl.jpg">
+        <img src="https://www.w3schools.com/html/img_chania.jpg"
+        alt="Responsive image"
+        width="400">
+        <h2>3.Audio</h2>
+        <audio controls loop preload="metadata">
+            <source src="https://www.w3schools.com/html/horse.mp3"
+            type="audio/mpeg">
+         Your Browser does not support audio.
+
+        </audio>
+        <h2>4.Video</h2>
+        <video width="400" controls poster="https://www.w3schools.com/html/img_chania.jpg"
+        preload="metadata">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4"
+        type="video/mp4">
+        Your Browser does not support video.
+    </video>
+<h2>5.Autoplay Video</h2>
+<video width="400"Autoplay muted loop>
+    <source src="https://www.w3schools.com/html/mov_bbb.mp4">
+    type="video/mp4">
+</video>
+    
+    </picture>
+</body>
+</html>

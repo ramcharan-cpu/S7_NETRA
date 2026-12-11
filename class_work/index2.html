@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Food Delivery System</title>
+</head>
+
+<body>
+    <h2>Online Food Delivery System</h2>
+
+    <button onclick="loadRestaurants()">Load Restaurants</button>
+
+    <div id="result"></div>
+
+    <script>
+        let data = [
+            { "name": "Spice Garden", "category": "South Indian", "location": "Vijayawada" },
+            { "name": "Food Palace", "category": "North Indian", "location": "Hyderabad" },
+            { "name": "Pizza Corner", "category": "Fast Food", "location": "Coimbatore" },
+            { "name": "Tasty Bites", "category": "Chinese", "location": "Chennai" },
+            { "name": "Green Leaf", "category": "Vegetarian", "location": "Madurai" }
+        ];
+
+        function loadRestaurants() {
+            let output = "";
+
+            data.forEach(function(r) {
+                output += "<h3>" + r.name + "</h3>";
+                output += "Category: " + r.category + "<br>";
+                output += "Location: " + r.location + "<br><br>";
+            });
+
+            document.getElementById("result").innerHTML = output;
+        }
+    </script>
+</body>
+</html>

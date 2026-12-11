@@ -1,0 +1,82 @@
+c<!DOCTYPE html>
+<html >
+<head>
+    
+    <title>REsponsive web design</title>
+    <style>
+        body {
+            font-family: Arial,  sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f4f4f8;
+        }
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            min-width: 280px;
+            margin: auto;
+            background-color: white;
+            padding: 2rem;
+        }
+        .box {
+            width: 80%;
+            height: 20vh;
+            padding: 2em;
+            margin: 2rem auto;
+            background-color: lightblue;
+            font-size: 2vw;
+        }
+        .heding{
+            font-size: clamp(20px, 4vw, 40px);
+        }
+        .content{
+             width: min(100%,700px);
+             padding: max(10px , 2%);
+             margin: auto;
+             background-color: rgb(237, 224, 79);
+
+        }
+        .card{
+            width: calc(100% - 40px);
+            margin: 20px auto;
+            padding: 15px;
+            background-color: lightgreen;
+        }
+        p{
+            font-size: 1rem;
+            font-family: Arial,  sans-serif;
+            font-weight: 400;
+            line-height: 1.6;
+            letter-spacing: 1px;
+            text-align: justify;
+        }
+        @media (max-width: 600px) {
+            .box {
+                font-size: 5vw;
+            }
+            .container{
+                width: 95%;
+            }
+            
+        }
+
+    </style>
+</head>
+<body>
+    
+    <div class ="container">
+        <h1 class="Heading">Responsive Web Design</h1>
+        <div class="box">
+            Responsive units example
+        </div>
+        <div class ="content">
+            <h2>fluid sizing </h2>
+            <p>   the content adjusts its size based on the available screen width its width   </p>
+        </div>
+    <div class="card">
+        <h2> Responsive card</h2>
+        <p> This card uses  responsive sizing and typography   </p>
+    </div>
+    </div>
+</body>
+</html>
